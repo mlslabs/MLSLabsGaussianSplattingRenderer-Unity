@@ -136,3 +136,17 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# MLSLabs
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Assets/
+/ProjectSettings/
+/Native/
+*.pdb
+*.tgz
+*.unitypackage
+.DS_Store
+Thumbs.db
