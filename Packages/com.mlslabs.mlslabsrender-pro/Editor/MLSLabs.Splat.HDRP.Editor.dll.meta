@@ -1,12 +1,12 @@
 fileFormatVersion: 2
-guid: 5ed7b8a32bf742909e20dab0f41f89a9
+guid: 69cc83bf6c5244daa2cd4886360a879e
 PluginImporter:
   externalObjects: {}
   serializedVersion: 2
   iconMap: {}
   executionOrder: {}
   defineConstraints:
-  - MLSLABS_SPLAT_URP_14
+  - MLSLABS_SPLAT_HDRP_17
   isPreloaded: 0
   isOverridable: 0
   isExplicitlyReferenced: 0

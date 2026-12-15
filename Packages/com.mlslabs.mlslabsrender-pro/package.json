@@ -1,15 +1,17 @@
 {
   "name": "com.mlslabs.mlslabsrender-pro",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "MLSLabsRenderer-Pro",
   "author": {
     "name": "MLSLabs"
   },
-  "description": "Native Vulkan and Windows Direct3D 12 rendering for PLY, SPZ, SOG, and playback for PLY/SOG sequences. Uses URP 12.1, 14.0, or 17.6 with the matching Unity editor.",
-  "unity": "2021.3",
+  "description": "Native Vulkan and Windows Direct3D 11/12 rendering for PLY, SPZ, SOG, and playback for PLY/SOG sequences. Uses the project's installed URP or HDRP pipeline.",
+  "unity": "6000.6",
   "dependencies": {
     "com.unity.modules.imgui": "1.0.0",
     "com.unity.modules.unitywebrequest": "1.0.0",
-    "com.unity.modules.xr": "1.0.0"
-  }
+    "com.unity.modules.xr": "1.0.0",
+    "com.unity.timeline": "6.6.0"
+  },
+  "unityRelease": "8f1"
 }
