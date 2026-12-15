@@ -92,7 +92,7 @@ MLSLabsGaussianSplattingRenderer-Unity/
 
 [查看 Unity 插件目录](Packages/com.mlslabs.mlslabsrender-pro/) · [离线安装包使用说明](docs/Installation.md) · [下载测试数据](TestData/ply/README.md)
 
-**Pro 1.0.2 · Unity 6000.6 · URP / HDRP 17.6.0** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_V1.0.2)
+**Pro 1.0.2 · Unity 6000.6 · URP / HDRP 17.6.0** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.2_Unity6000.6)
 
 DX11 兼容模式要求显卡与驱动支持 Direct3D 12、Shader Model 6 和跨 API 共享围栏。
 

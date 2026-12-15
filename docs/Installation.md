@@ -1,6 +1,6 @@
 # Installation · 安装指南
 
-[English](../README.md) · [中文](../README_CN.md) · [Pro_V1.0.2](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_V1.0.2)
+[English](../README.md) · [中文](../README_CN.md) · [Pro_V1.0.2](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.2_Unity6000.6)
 
 **Unity 6000.6 · URP / HDRP 17.6.0 · Timeline 6.6.0**
 
