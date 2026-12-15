@@ -158,13 +158,3 @@ The following ideas are under review and have no assigned release date.
 1. Added URP support for Unity 2022.3 and 2021.3.
 2. Added HDRP support for Unity 6000.6, 2022.3 and 2021.3.
 3. Added support for DirectX 11 on Windows.
-
-**Pro 1.0.1 · Unity 6.6 · URP 17**
-
-1. **Static assets** — Import PLY, SOG and SPZ from the MLS menu and position them using Transform.
-2. **Volumetric video** — Select multiple frames and schedule playback with Splat Player or Timeline.
-3. **Asset deployment** — Bundle imported assets under StreamingAssets and distribute the complete Windows build folder.
-4. **Platforms** — Use Vulkan or Direct3D 12 on Windows x64 and Vulkan on PICO Android ARM64.
-5. **Accounts** — Sign in with an active membership to hide the Windows editor watermark after online verification.
-
-<!-- Add earlier versions, benchmark changes, features, compatibility notes and fixes here. -->

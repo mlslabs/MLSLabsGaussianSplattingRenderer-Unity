@@ -158,13 +158,3 @@ DX11 兼容模式要求显卡与驱动支持 Direct3D 12、Shader Model 6 和跨
 1. 新增 Unity 2022.3 和 Unity 2021.3 的 URP 支持。
 2. 新增 Unity 6000.6、2022.3 和 2021.3 的 HDRP 支持。
 3. 新增 Windows DirectX 11 图形 API 支持。
-
-**Pro 1.0.1 · Unity 6.6 · URP 17**
-
-1. **静态模型**　通过 MLS 菜单导入 PLY、SOG 和 SPZ，使用 Transform 调整场景中的位置、旋转和缩放。
-2. **体积视频**　批量选择序列帧，通过 Splat Player 或 Timeline 设定播放时机。
-3. **资源管理**　导入的模型随 StreamingAssets 目录打包，支持将 Windows 构建输出复制到其他电脑运行。
-4. **平台适配**　Windows x64 使用 Vulkan 或 Direct3D 12，PICO 使用 Android ARM64 和 Vulkan。
-5. **账号与水印**　Windows 编辑器登录后，有效会员通过联网验证可隐藏水印。
-
-<!-- 在此补充历史版本号、性能变化、功能更新、兼容性及修复记录。 -->
