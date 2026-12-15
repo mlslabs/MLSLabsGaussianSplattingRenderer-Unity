@@ -4,11 +4,11 @@
   <a href="https://mlslabs.com.cn/"><img src="Media/image/mlslabs.png" height="126" alt="MLSLabs"></a>
   <p><strong>MLSLabsRenderer-Pro (3D Gaussian Splatting Unity Plugin)</strong></p>
   <p><a href="https://mls4dlive.cn/"><strong>Official Website · mls4dlive</strong></a></p>
-  <p>View 3D Gaussian splats and play 4D volumetric video in Unity URP.<br>Sequence clips in Timeline and explore scenes on Windows and PICO.</p>
-  <p><img src="Media/image/unity.svg" alt="Unity 6.6"> <img src="Media/image/unity2022.svg" alt="Unity 2022"> <img src="Media/image/unity2021.svg" alt="Unity 2021"> <img src="Media/image/3dgs.svg" alt="Topic 3DGS"> <img src="Media/image/4dgs.svg" alt="Topic 4DGS"> <img src="Media/image/platform.svg" alt="Platform Windows + Android"> </p>
+  <p>View 3D Gaussian splats and play 4D volumetric video in Unity URP and HDRP.<br>Sequence clips in Timeline and explore scenes on Windows and PICO.</p>
+  <p><img src="Media/image/unity-2021.3.svg" alt="Unity 2021.3"> <img src="Media/image/3dgs.svg" alt="Topic 3DGS"> <img src="Media/image/4dgs.svg" alt="Topic 4DGS"> <img src="Media/image/platform.svg" alt="Platform Windows + Android"> </p>
   <p>
 <a href="#downloads"><strong>Downloads</strong></a> •
-<a href="https://www.youtube.com/watch?v=IoY80YsT9Wc"><strong>Video (UE)</strong></a> •
+<a href="https://www.bilibili.com/video/BV122sf6GEcE/"><strong>Unity tutorial</strong></a> •
 <a href="docs/Manual.md"><strong>User Guide</strong></a> •
 <a href="docs/Android.md"><strong>Android Guide</strong></a> •
 <a href="#docs"><strong>Docs</strong></a> •
@@ -22,7 +22,6 @@
 <a href="#features"><strong>Features</strong></a> •
 <a href="#project-structure"><strong>Project Structure</strong></a> •
 <a href="#roadmap"><strong>Roadmap</strong></a> •
-<a href="https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE/tree/Lite_1.0_ue5.5"><strong>UE Lite</strong></a> •
 <a href="#release-notes"><strong>Release Notes</strong></a>
   </p>
 </div>
@@ -43,7 +42,7 @@
 
 [MaLanShan Audio & Video Laboratory](https://mlslabs.com.cn/) developed **MLSLabsRenderer-Pro** for teams building reconstructed scenes, volumetric video and immersive experiences in Unity. Static splats and animated sequences appear as scene objects that you can frame, rotate and scale in the Scene view.
 
-A URP Renderer Feature connects the native renderer to the camera. The renderer groups splats by screen tile, while the player prefetches and caches PLY frames. Use one Timeline to synchronize volumetric clips with camera moves and scene animation.
+A URP Renderer Feature or HDRP Custom Pass connects the native renderer to the camera. The renderer groups splats by screen tile, while the player prefetches and caches PLY frames. Use one Timeline to synchronize volumetric clips with camera moves and scene animation.
 
 ---
 
@@ -75,7 +74,6 @@ The [UPM folder](Packages/com.mlslabs.mlslabsrender-pro/) contains editor tools,
 
 ### Features
 
-<!-- https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE/tree/Pro_2.0_ue5.5 | UE reference only: RTX 4070 Ti, 5M+ / 50+ FPS static, 100K+ / 100+ FPS dynamic. -->
 - **High-performance static 3DGS** — At 4K, a scene with 5 million Gaussian splats renders at 80+ FPS in URP and 60+ FPS in HDRP on an NVIDIA GeForce RTX 5070.
 
 <img src="Media/image/WenChangGe.png" width="1000" alt="WenChangGe rendered with 3DGS in Unity">
@@ -94,7 +92,9 @@ The [UPM folder](Packages/com.mlslabs.mlslabsrender-pro/) contains editor tools,
 
 [Unity package](Packages/com.mlslabs.mlslabsrender-pro/) · [Offline installation](docs/Installation.md) · [Download test data](TestData/ply/README.md)
 
-<!-- [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases) -->
+**Pro 1.0.2 · Unity 2021.3 · URP / HDRP 12.1.15** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_V1.0.2)
+
+DX11 compatibility mode requires a GPU and driver that support Direct3D 12, Shader Model 6 and cross-API shared fences.
 
 <a name="docs"></a>
 
@@ -107,8 +107,8 @@ Download and extract the repository. Keep the entire [UPM folder](Packages/com.m
 **Graphics and devices**
 
 - **Operating system** — Windows 10 or 11 (64-bit)
-- **Unity** — Unity 6.6, Unity 2022 or Unity 2021
-- **Graphics API** — DirectX 12 or Vulkan
+- **Unity** — 2021.3 (URP or HDRP 12.1.15)
+- **Graphics API** — DirectX 11, DirectX 12 or Vulkan
 - **Desktop graphics** — DirectX 11-capable graphics hardware from the following families or newer
     - **NVIDIA** — GeForce RTX 20 series or later
     - **AMD** — Radeon RX 6000 series or later
@@ -152,6 +152,12 @@ The following ideas are under review and have no assigned release date.
 <a name="release-notes"></a>
 
 ## Release Notes
+
+**Pro 1.0.2 · Unity 2021.3 · URP / HDRP 12.1.15**
+
+1. Added URP support for Unity 2022.3 and 2021.3.
+2. Added HDRP support for Unity 6000.6, 2022.3 and 2021.3.
+3. Added support for DirectX 11 on Windows.
 
 **Pro 1.0.1 · Unity 6.6 · URP 17**
 

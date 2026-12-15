@@ -6,7 +6,7 @@ PluginImporter:
   iconMap: {}
   executionOrder: {}
   defineConstraints:
-  - MLSLABS_SPLAT_URP_17
+  - MLSLABS_SPLAT_URP_12
   isPreloaded: 0
   isOverridable: 0
   isExplicitlyReferenced: 0

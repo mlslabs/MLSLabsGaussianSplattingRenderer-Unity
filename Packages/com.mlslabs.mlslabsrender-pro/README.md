@@ -1,17 +1,18 @@
 # MLSLabsRenderer-Pro
 
-支持 Unity 2021.3／URP 12.1、Unity 2022.3／URP 14.0 和 Unity 6000.6／URP 17.6。请先在项目中启用对应的 Unity URP。Windows x64 可用 Vulkan 或 Direct3D 12，PICO Android ARM64 使用 Vulkan。头显场景的 XR 相机和 XR 运行环境由宿主项目配置。
+要求 Unity 2021.3 和相应的 URP 或 HDRP 12.1.15。Windows x64 支持 Vulkan、Direct3D 11 和 Direct3D 12，PICO Android ARM64 使用 URP 和 Vulkan。头显场景的 XR 相机和 XR 运行环境由宿主项目配置。
 
-公开版 1.0.1 支持静态 PLY、SPZ、SOG 和 PLY／SOG 帧序列。序列默认按累计播放时间选帧，PLY 序列支持原生预取和 GPU 帧缓存。公开包不包含 MLS 文件解析器、MLS GPU 求值 Shader 或 C# MLS 播放组件。
+公开版 1.0.2 支持静态 PLY、SPZ、SOG 和 PLY／SOG 帧序列。序列默认按累计播放时间选帧，PLY 序列支持原生预取和 GPU 帧缓存。公开包不包含 MLS 文件解析器、MLS GPU 求值 Shader 或 C# MLS 播放组件。
 
 ## Windows 快速开始
 
-1. 如果使用 .tgz，打开 **Window → Package Manager**，通过 **Install package from tarball** 安装。如果使用 .unitypackage，先启用当前 Unity 版本对应的 URP，再通过 **Assets → Import Package → Custom Package…** 导入。
-2. 插件导入后会在 Graphics 和各个 Quality 档位使用的可编辑 Universal Renderer 上添加 **MLSLabs Splat Render Feature**。MSAA 和后处理由项目设置管理。Windows 单眼相机启用 MSAA 时，插件会在需要时为高斯 Pass 准备单采样纹理。在 **Edit → Project Settings → Player** 确认 Windows 图形 API。切换 API 或更新已加载的原生 DLL 后，重开 Unity。
+1. 如果使用 .tgz，打开 **Window → Package Manager**，通过 **Install package from tarball** 安装。如果使用 .unitypackage，先启用项目所需的渲染管线和 Timeline 1.6.5，再通过 **Assets → Import Package → Custom Package…** 导入。
+2. URP 项目导入后会在 Graphics 和各个 Quality 档位使用的可编辑 Universal Renderer 上添加 **MLSLabs Splat Render Feature**。MSAA 和后处理由项目设置管理。普通单眼相机可通过单采样中间纹理合成。XR 请使用单采样的双层眼纹理，关闭 MSAA。在 **Edit → Project Settings → Player** 确认 Windows 图形 API。切换 API 或更新已加载的原生 DLL 后，重开 Unity。
 3. 用 **MLS → Add 3DGS from File…** 选择 PLY、SPZ 或使用无损 WebP 的单文件 SOG v2/v3。序列用 **Add 4DGS from PLY or SOG Files…** 从同一目录多选帧文件，按文件名的数字顺序播放。每组序列集中存放在 `Assets/StreamingAssets/Splats/Sequences/序列名`。再次导入同一组帧时复用已有目录。两种工具新建的对象使用 X 旋转 180°、X 缩放 -1。编辑模式会在 Scene 视图显示静态模型或序列首帧。点击 **Play** 后可播放 4DGS 序列。
-4. 可以先在 Project 窗口找到 **QuickStart.ply**。将它的磁盘绝对路径填到 **Source Path**。样例位于世界坐标 (0, 0, 3) 附近。空对象使用默认变换，让 Main Camera 朝向正 Z。
 
 通过 **MLS → Gaussian Splat Options** 打开当前场景共用的高斯渲染设置。公开插件固定使用 Tile 渲染，可在 **Tile Mobile Performance** 下调整移动端参数。编辑模式下修改后，保存场景即可保留设置。菜单、渲染选项和编辑器登录窗口跟随 Unity 编辑器语言。
+
+在 URP 中，选中当前质量档位使用的 Renderer 资源，展开 **MLSLabs Splat Render Feature**。**Render After Volume Effects** 默认勾选，高斯在 Volume 后处理之后绘制。取消勾选时，高斯会参与色调映射、泛光等后处理。开启时，不写入深度的透明物体可能无法遮挡高斯。
 
 在 **Gaussian Splat Rendering Options → Composite Color** 中设置场景的饱和度和对比度。
 
@@ -36,4 +37,10 @@ XR 相机、手柄和 XR 运行环境由宿主工程配置。
 导入的 4DGS 序列通过 **Sequence Files** 保存每帧的包内相对路径。PICO 播放前会异步解包到应用内部缓存，解包完后由原生播放器读取。序列越大，首次启动时的解包等待越长。
 
 
-首次导入时，插件会识别已安装的 URP 版本并自动启用对应接入。Splat Timeline Track 随包交付。缺少官方 Unity Timeline 时，Package Manager 会按 Unity 版本安装它。Unity 2021.3 使用 Windows 渲染。
+编辑器左上角的单文件图标用于导入 3DGS，多文件图标用于导入 4DGS 序列。首次导入后请等待 Unity 编译结束。
+
+
+插件导入后识别项目已有的渲染管线包，无需再安装另一套。首次导入时，Unity 会重新编译以启用对应接入。切换项目的活动管线后自动使用对应的接入。HDRP 通过自动注册的 Custom Pass 渲染。在 **MLS → Gaussian Splat Options** 中切换 **Render After Volume Effects（在 Volume 后处理之后渲染）**，默认勾选。保存场景即可保留设置。手动添加的 Custom Pass 仍由所属 Volume 的 Injection Point 控制。
+
+
+Direct3D 11 兼容模式使用同一显卡上的 Direct3D 12 计算管线与共享纹理，需要支持 Direct3D 12、Shader Model 6 和跨 API 共享围栏的驱动。无需切换工程图形 API。
