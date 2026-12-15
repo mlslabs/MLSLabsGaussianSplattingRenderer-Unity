@@ -1,27 +1,15 @@
 # Installation · 安装指南
 
-[English overview](../README.md) · [中文首页](../README_CN.md)
+[English](../README.md) · [中文](../README_CN.md) · [Pro_V1.0.2](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_V1.0.2)
 
-Use one installation method per project. Remove the legacy package com.mlslabs.splat-player before upgrading.
+**Unity 2022.3 · URP / HDRP 14.0.12 · Timeline 1.7.7**
 
-每个工程只选一种安装方式。旧版用户请先移除 com.mlslabs.splat-player。
+Use the ZIP matching your Unity version. Extract it, open Window → Package Manager and choose **Install package from tarball…** to select MLSLabsRenderer-Pro-1.0.2.tgz. If you cloned this branch, choose **Install package from disk…** and select [package.json](../Packages/com.mlslabs.mlslabsrender-pro/package.json) instead. Install only once.
 
-| Format / 格式 | Unity menu / 菜单 | Select / 选择 |
-| --- | --- | --- |
-| Local UPM | Window → Package Manager → + → Install package from disk… | Packages/com.mlslabs.mlslabsrender-pro/package.json |
-| Tarball | Window → Package Manager → + → Install package from tarball… | MLSLabsRenderer-Pro-1.0.1.tgz |
-| Asset package | Assets → Import Package → Custom Package… | MLSLabsRenderer-Pro-1.0.1.unitypackage |
+下载与 Unity 版本匹配的 ZIP 并解压。在 Window → Package Manager 中选择 **Install package from tarball…** 并打开 MLSLabsRenderer-Pro-1.0.2.tgz。使用本分支时，也可以选择 **Install package from disk…** 并指定 [package.json](../Packages/com.mlslabs.mlslabsrender-pro/package.json)。两种方式任选其一。
 
-For the asset package, install URP 17.6.0 and Timeline 6.6.0 first. Keep all plugin files selected during import.
+DX11 compatibility mode requires a GPU and driver that support Direct3D 12, Shader Model 6 and cross-API shared fences. PICO uses URP and Vulkan.
 
-使用 .unitypackage 时，先安装 URP 17.6.0 和 Timeline 6.6.0。导入时保留全部插件文件。
+DX11 兼容模式要求显卡与驱动支持 Direct3D 12、Shader Model 6 和跨 API 共享围栏。 PICO 使用 URP 和 Vulkan。
 
-File names illustrate version 1.0.1. Select the archive you actually downloaded.
-
-表中以 1.0.1 为例，安装时请选择实际下载的文件。
-
-## Verify rendering · 检查渲染
-
-Check the active Universal Renderer for **MLSLabs Splat Render Feature**. Restart Unity after changing the graphics API or replacing a loaded native library.
-
-检查当前质量档位使用的 Universal Renderer 是否包含 **MLSLabs Splat Render Feature**。切换图形 API 或替换已加载的原生库后，请重启 Unity。
+[随包说明](../Packages/com.mlslabs.mlslabsrender-pro/README.md)

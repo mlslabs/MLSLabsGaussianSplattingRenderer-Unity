@@ -4,11 +4,11 @@
   <a href="https://mlslabs.com.cn/"><img src="Media/image/mlslabs.png" height="126" alt="MLSLabs"></a>
   <p><strong>MLSLabsRenderer-Pro （Unity 3D 高斯渲染插件）</strong></p>
   <p><a href="https://mls4dlive.cn/"><strong>官方网站 · mls4dlive</strong></a></p>
-  <p>面向 Unity URP 的高性能 3D 高斯泼溅与 4D 体积视频插件。<br>使用原生 Tile 渲染管线实时显示高斯场景，通过 Timeline 控制体积视频播放。</p>
-  <p><img src="Media/image/unity.svg" alt="Unity 6.6"> <img src="Media/image/unity2022.svg" alt="Unity 2022"> <img src="Media/image/unity2021.svg" alt="Unity 2021"> <img src="Media/image/3dgs.svg" alt="Topic 3DGS"> <img src="Media/image/4dgs.svg" alt="Topic 4DGS"> <img src="Media/image/platform.svg" alt="Platform Windows + Android"> </p>
+  <p>面向 Unity URP 和 HDRP 的高性能 3D 高斯泼溅与 4D 体积视频插件。<br>使用原生 Tile 渲染管线实时显示高斯场景，通过 Timeline 控制体积视频播放。</p>
+  <p><img src="Media/image/unity-2022.3.svg" alt="Unity 2022.3"> <img src="Media/image/3dgs.svg" alt="Topic 3DGS"> <img src="Media/image/4dgs.svg" alt="Topic 4DGS"> <img src="Media/image/platform.svg" alt="Platform Windows + Android"> </p>
   <p>
 <a href="#downloads"><strong>下载与安装包</strong></a> •
-<a href="https://www.bilibili.com/video/BV122sf6GEcE/"><strong>教学视频（UE）</strong></a> •
+<a href="https://www.bilibili.com/video/BV122sf6GEcE/"><strong>教学视频（Unity）</strong></a> •
 <a href="docs/Manual_CN.md"><strong>使用手册</strong></a> •
 <a href="docs/Android_CN.md"><strong>Android 打包指南</strong></a> •
 <a href="#docs"><strong>文档</strong></a> •
@@ -22,7 +22,6 @@
 <a href="#features"><strong>核心特性</strong></a> •
 <a href="#project-structure"><strong>项目结构</strong></a> •
 <a href="#roadmap"><strong>路线图</strong></a> •
-<a href="https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE/tree/Lite_1.0_ue5.5"><strong>UE 入门版</strong></a> •
 <a href="#release-notes"><strong>版本记录</strong></a>
   </p>
 </div>
@@ -43,7 +42,7 @@
 
 **MLSLabsRenderer-Pro** 由[马栏山音视频实验室](https://mlslabs.com.cn/)开发，面向在 Unity 中制作三维重建场景、体积视频和沉浸式体验的团队。插件将静态高斯模型和逐帧采集的动态序列作为场景对象管理，支持在 Scene 视图中定位、旋转、缩放和预览。
 
-插件通过 URP Renderer Feature 接入相机渲染流程。原生渲染器按屏幕分块处理高斯点，播放器负责帧序列预取与缓存。制作动态镜头时，可以把体积视频、相机运动和场景动画放在同一条时间轴上。
+插件通过 URP Renderer Feature 或 HDRP Custom Pass 接入相机渲染流程。原生渲染器按屏幕分块处理高斯点，播放器负责帧序列预取与缓存。制作动态镜头时，可以把体积视频、相机运动和场景动画放在同一条时间轴上。
 
 ---
 
@@ -93,7 +92,9 @@ MLSLabsGaussianSplattingRenderer-Unity/
 
 [查看 Unity 插件目录](Packages/com.mlslabs.mlslabsrender-pro/) · [离线安装包使用说明](docs/Installation.md) · [下载测试数据](TestData/ply/README.md)
 
-<!-- [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases) -->
+**Pro 1.0.2 · Unity 2022.3 · URP / HDRP 14.0.12** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_V1.0.2)
+
+DX11 兼容模式要求显卡与驱动支持 Direct3D 12、Shader Model 6 和跨 API 共享围栏。
 
 <a name="docs"></a>
 
@@ -106,8 +107,8 @@ MLSLabsGaussianSplattingRenderer-Unity/
 **显卡与设备要求**
 
 - **操作系统**: Windows 10 或 11 (64位)
-- **Unity版本**: Unity6.6、Unity2022、Unity2021
-- **图形 API**: DirectX 12 或 Vulkan。
+- **Unity版本**: 2022.3（URP 或 HDRP 14.0.12）
+- **图形 API**: DirectX 11、DirectX 12 或 Vulkan。
 - **显卡**: 需支持 DirectX 11 的以下系列或更新型号：
   - **NVIDIA**: GeForce RTX 20 系列及以上。
   - **AMD**: Radeon RX 6000 系列及以上。
@@ -151,6 +152,12 @@ MLSLabsGaussianSplattingRenderer-Unity/
 <a name="release-notes"></a>
 
 ## 版本记录
+
+**Pro 1.0.2 · Unity 2022.3 · URP / HDRP 14.0.12**
+
+1. 新增 Unity 2022.3 和 Unity 2021.3 的 URP 支持。
+2. 新增 Unity 6000.6、2022.3 和 2021.3 的 HDRP 支持。
+3. 新增 Windows DirectX 11 图形 API 支持。
 
 **Pro 1.0.1 · Unity 6.6 · URP 17**
 
