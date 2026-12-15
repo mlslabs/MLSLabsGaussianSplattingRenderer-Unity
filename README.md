@@ -92,7 +92,7 @@ The [UPM folder](Packages/com.mlslabs.mlslabsrender-pro/) contains editor tools,
 
 [Unity package](Packages/com.mlslabs.mlslabsrender-pro/) · [Offline installation](docs/Installation.md) · [Download test data](TestData/ply/README.md)
 
-**Pro 1.0.2 · Unity 2022.3 · URP / HDRP 14.0.12** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_V1.0.2)
+**Pro 1.0.2 · Unity 2022.3 · URP / HDRP 14.0.12** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.2_Unity6000.6)
 
 DX11 compatibility mode requires a GPU and driver that support Direct3D 12, Shader Model 6 and cross-API shared fences.
 
