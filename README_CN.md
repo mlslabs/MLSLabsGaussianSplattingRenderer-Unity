@@ -8,7 +8,7 @@
   <p><img src="Media/image/unity-6000.6.svg" alt="Unity 6000.6"> <img src="Media/image/3dgs.svg" alt="Topic 3DGS"> <img src="Media/image/4dgs.svg" alt="Topic 4DGS"> <img src="Media/image/platform.svg" alt="Platform Windows + Android"> </p>
   <p>
 <a href="#downloads"><strong>下载与安装包</strong></a> •
-<a href="https://www.bilibili.com/video/BV122sf6GEcE/"><strong>教学视频（Unity）</strong></a> •
+<a href="https://www.bilibili.com/video/BV1NcUTziETV/"><strong>教学视频（Unity）</strong></a> •
 <a href="docs/Manual_CN.md"><strong>使用手册</strong></a> •
 <a href="docs/Android_CN.md"><strong>Android 打包指南</strong></a> •
 <a href="#docs"><strong>文档</strong></a> •
@@ -78,7 +78,7 @@ MLSLabsGaussianSplattingRenderer-Unity/
 
 <img src="Media/image/WenChangGe.png" width="1000" alt="Unity 中的文昌阁 3DGS 渲染效果">
 
-- **动态 4DGS 播放**　按文件名数字顺序加载 PLY 或 SOG 帧序列，支持循环、源帧率控制和首帧预览。在NVIDIA RTX 5070上播放每帧10万+高斯点的序列，渲染帧率达到100FPS+。
+- **动态 4DGS 播放**　按文件名数字顺序加载 PLY 或 SOG 帧序列，支持循环、源帧率控制和首帧预览。在 NVIDIA GeForce RTX 5070 上播放每帧 10 万个高斯点的序列时，渲染帧率可达 200+ FPS。
 - **Timeline 集成**　将 Splat Player 绑定到 Splat Timeline Track。拖动片段设定播放区间，用 Source Frame Offset 指定素材起始帧。
 - **压缩模型**　支持 SPZ 和单文件 SOG 静态模型。SOG v2/v3 读取无损 WebP 数据，可减少模型分发时的存储占用。
 - **Android 移动端**　支持Android设备渲染高斯，25万+高斯点，60+ FPS（在REDMI K80上测试）。
