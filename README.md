@@ -8,7 +8,7 @@
   <p><img src="Media/image/unity-2021.3.svg" alt="Unity 2021.3"> <img src="Media/image/3dgs.svg" alt="Topic 3DGS"> <img src="Media/image/4dgs.svg" alt="Topic 4DGS"> <img src="Media/image/platform.svg" alt="Platform Windows + Android"> </p>
   <p>
 <a href="#downloads"><strong>Downloads</strong></a> •
-<a href="https://www.bilibili.com/video/BV122sf6GEcE/"><strong>Unity tutorial</strong></a> •
+<a href="https://www.youtube.com/watch?v=TcdkgnEYezU"><strong>Unity tutorial</strong></a> •
 <a href="docs/Manual.md"><strong>User Guide</strong></a> •
 <a href="docs/Android.md"><strong>Android Guide</strong></a> •
 <a href="#docs"><strong>Docs</strong></a> •
@@ -78,7 +78,7 @@ The [UPM folder](Packages/com.mlslabs.mlslabsrender-pro/) contains editor tools,
 
 <img src="Media/image/WenChangGe.png" width="1000" alt="WenChangGe rendered with 3DGS in Unity">
 
-- **Dynamic 4DGS playback** — Play PLY or SOG frames in numeric filename order with first-frame preview, looping and source frame rate control. An NVIDIA GeForce RTX 5070 renders 100,000+ splats per frame at 100+ FPS.
+- **Dynamic 4DGS playback** — Play PLY or SOG frames in numeric filename order with first-frame preview, looping and source frame rate control. On an NVIDIA GeForce RTX 5070, sequences with 100,000 splats per frame render at 200+ FPS.
 - **Timeline integration** — Bind a Splat Player to a Splat Timeline Track. Trim each clip and set Source Frame Offset to choose the first source frame.
 - **Compressed models** — Import SPZ and single-file SOG assets. SOG v2/v3 uses lossless WebP to reduce the storage needed for distribution.
 - **Android rendering** — The REDMI K80 renders 250,000+ Gaussian splats at 60+ FPS.
