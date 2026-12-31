@@ -74,15 +74,15 @@ The [UPM folder](Packages/com.mlslabs.mlslabsrender-pro/) contains editor tools,
 
 ### Features
 
-- **High-performance static 3DGS** — At 4K, a scene with 5 million Gaussian splats renders at 80+ FPS in URP and 60+ FPS in HDRP on an NVIDIA GeForce RTX 5070.
+- **High-performance static 3DGS** — At 4K, an NVIDIA GeForce RTX 5070 renders 5 million Gaussian splats at 130+ FPS in URP and 100+ FPS in HDRP.
 
 <img src="Media/image/WenChangGe.png" width="1000" alt="WenChangGe rendered with 3DGS in Unity">
 
-- **Dynamic 4DGS playback** — Play PLY or SOG frames in numeric filename order with first-frame preview, looping and source frame rate control. On an NVIDIA GeForce RTX 5070, sequences with 100,000 splats per frame render at 200+ FPS.
+- **Dynamic 4DGS playback** — Play PLY or SOG frames in numeric filename order with first-frame preview, looping and source frame rate control. On an NVIDIA GeForce RTX 5070, sequences with 100,000 splats per frame render at 500+ FPS.
 - **Timeline integration** — Bind a Splat Player to a Splat Timeline Track. Trim each clip and set Source Frame Offset to choose the first source frame.
 - **Compressed models** — Import SPZ and single-file SOG assets. SOG v2/v3 uses lossless WebP to reduce the storage needed for distribution.
 - **Android rendering** — The REDMI K80 renders 250,000+ Gaussian splats at 60+ FPS.
-- **Standalone VR** — The PICO 4 Ultra Enterprise renders 250,000+ Gaussian splats at 25+ FPS in standalone mode. PC streaming is also supported.
+- **Standalone VR** — The PICO 4 Ultra Enterprise renders 250,000+ Gaussian splats at 45+ FPS in standalone mode. PC streaming is also supported.
 
 ---
 
@@ -92,7 +92,7 @@ The [UPM folder](Packages/com.mlslabs.mlslabsrender-pro/) contains editor tools,
 
 [Unity package](Packages/com.mlslabs.mlslabsrender-pro/) · [Offline installation](docs/Installation.md) · [Download test data](TestData/ply/README.md)
 
-**Pro 1.0.2 · Unity 2021.3 · URP / HDRP 12.1.15** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.2_Unity6000.6)
+**Pro 1.0.3 · Unity 2021.3 · URP / HDRP 12.1.15** · [Tag](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/tree/Pro_v1.0.3_Unity2021.3) · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases)
 
 DX11 compatibility mode requires a GPU and driver that support Direct3D 12, Shader Model 6 and cross-API shared fences.
 
@@ -152,6 +152,12 @@ The following ideas are under review and have no assigned release date.
 <a name="release-notes"></a>
 
 ## Release Notes
+
+**Pro 1.0.3 · Unity 2021.3 · URP / HDRP 12.1.15**
+
+1. **Windows rendering** — At 4K, an NVIDIA GeForce RTX 5070 renders 5 million Gaussian splats at 130+ FPS in URP and 100+ FPS in HDRP.
+2. **VR rendering** — The PICO 4 Ultra renders 100,000+ Gaussian splats at 60+ FPS.
+3. **Menus and settings** — Choose Full Quality, Balanced or Performance, or customize individual rendering parameters. This update also improves the model Inspector and parameter descriptions in English and Chinese.
 
 **Pro 1.0.2 · Unity 2021.3 · URP / HDRP 12.1.15**
 
