@@ -74,15 +74,15 @@ MLSLabsGaussianSplattingRenderer-Unity/
 
 ### 核心特性
 
-- **高性能静态 3DGS**　支持标准 PLY模型的实时高质量渲染。以4K分辨率显示包含500万个高斯点的场景，帧率达到80 FPS +。（URP管线，在NVIDIA RTX 5070上测试，HDRP管线可达到60FPS+）
+- **高性能静态 3DGS**　支持实时渲染标准 PLY 模型。在 NVIDIA GeForce RTX 5070 上以 4K 分辨率渲染 500 万个高斯点时，URP 可达 130+ FPS，HDRP 可达 100+ FPS。
 
 <img src="Media/image/WenChangGe.png" width="1000" alt="Unity 中的文昌阁 3DGS 渲染效果">
 
-- **动态 4DGS 播放**　按文件名数字顺序加载 PLY 或 SOG 帧序列，支持循环、源帧率控制和首帧预览。在 NVIDIA GeForce RTX 5070 上播放每帧 10 万个高斯点的序列时，渲染帧率可达 200+ FPS。
+- **动态 4DGS 播放**　按文件名数字顺序加载 PLY 或 SOG 帧序列，支持循环、源帧率控制和首帧预览。在 NVIDIA GeForce RTX 5070 上播放每帧 10 万个高斯点的序列时，渲染帧率可达 500+ FPS。
 - **Timeline 集成**　将 Splat Player 绑定到 Splat Timeline Track。拖动片段设定播放区间，用 Source Frame Offset 指定素材起始帧。
 - **压缩模型**　支持 SPZ 和单文件 SOG 静态模型。SOG v2/v3 读取无损 WebP 数据，可减少模型分发时的存储占用。
 - **Android 移动端**　支持Android设备渲染高斯，25万+高斯点，60+ FPS（在REDMI K80上测试）。
-- **VR 头显**　支持VR头显机直接运行，25万+高斯点，25+ FPS（在Pico 4 Ultra Enterprise上测试），也支持PC串流播放。
+- **VR 头显**　PICO 4 Ultra Enterprise 一体机渲染 25 万个以上高斯点时可达 45+ FPS，也支持 PC 串流播放。
 
 ---
 
@@ -92,7 +92,7 @@ MLSLabsGaussianSplattingRenderer-Unity/
 
 [查看 Unity 插件目录](Packages/com.mlslabs.mlslabsrender-pro/) · [离线安装包使用说明](docs/Installation.md) · [下载测试数据](TestData/ply/README.md)
 
-**Pro 1.0.2 · Unity 2022.3 · URP / HDRP 14.0.12** · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.2_Unity6000.6)
+**Pro 1.0.3 · Unity 2022.3 · URP / HDRP 14.0.12** · [Tag](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/tree/Pro_v1.0.3_Unity2022.3) · [Releases](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases)
 
 DX11 兼容模式要求显卡与驱动支持 Direct3D 12、Shader Model 6 和跨 API 共享围栏。
 
@@ -152,6 +152,12 @@ DX11 兼容模式要求显卡与驱动支持 Direct3D 12、Shader Model 6 和跨
 <a name="release-notes"></a>
 
 ## 版本记录
+
+**Pro 1.0.3 · Unity 2022.3 · URP / HDRP 14.0.12**
+
+1. **Windows 渲染**　使用 NVIDIA GeForce RTX 5070 在 4K 分辨率下渲染 500 万个高斯点，URP 可达 130+ FPS，HDRP 可达 100+ FPS。
+2. **VR 渲染**　PICO 4 Ultra 渲染十万级高斯点时可达 60+ FPS。
+3. **菜单与设置**　新增原始画质、均衡和高性能三档画质预设，支持自定义渲染参数。优化了中英文参数说明和模型属性面板。
 
 **Pro 1.0.2 · Unity 2022.3 · URP / HDRP 14.0.12**
 
